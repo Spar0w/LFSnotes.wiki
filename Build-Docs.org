@@ -1,0 +1,14 @@
+* Build Notes
+** Mothership
+   * Xubuntu 20.04
+   * passes all checks in the script
+[[https://i.imgur.com/GPJ8RLW.png]]
+** LFS Build
+   * Directory Structure: /dev/sdb
+     * /dev/sdb1 -> /boot
+     * /dev/sdb2 -> /swap
+       * ~mkswap /dev/sdb2~
+     * /dev/sdb3 -> /
+       * FS -> ext4
+       * ~mkfs -v -t ext4 /dev/sdb3~
+   * /dev/sdb3 is mounted at $LFS
