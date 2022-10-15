@@ -12,3 +12,4 @@
        * FS -> ext4
        * ~mkfs -v -t ext4 /dev/sdb3~
    * /dev/sdb3 is mounted at $LFS
+[[https://i.imgur.com/Gl8IdRQ.png]]
